@@ -17,3 +17,6 @@ Demonstração do **Radar TI**, um painel de inventário de TI que consulta os c
 Tudo roda dentro da empresa, sem nuvem e sem programa de terceiros. O projeto está em constante evolução e novas funções podem ser incluídas no futuro.
 
 Desenvolvido por Junior Marchi.
+
+
+Conversa e novidades do projeto no fórum da Hashtag Treinamentos: https://forum.hashtagtreinamentos.com/c/hashtag/posts/n-829
