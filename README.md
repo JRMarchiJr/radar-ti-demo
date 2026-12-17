@@ -20,3 +20,4 @@ Desenvolvido por Junior Marchi.
 
 
 Conversa e novidades do projeto no fórum da Hashtag Treinamentos: https://forum.hashtagtreinamentos.com/c/hashtag/posts/n-829
+Vídeo de 1 minuto no LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7539376140801536000/
